@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Procedural Truth Verifier — Genesis Conductor</title>
+  <style>
+    :root {
+      --bg: #0a0e17;
+      --card: #121a2b;
+      --accent: #3dffb5;
+      --muted: #8ba3c7;
+      --text: #e8f0ff;
+      --warn: #ffb84d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      background: radial-gradient(ellipse at 20% 0%, #152040 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      padding: 3rem 1.5rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 2rem; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    .tagline { color: var(--accent); font-weight: 600; }
+    main { max-width: 900px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+    section {
+      background: var(--card);
+      border: 1px solid #1e2d4a;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { margin-top: 0; font-size: 1.1rem; color: var(--accent); }
+    code, pre {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.85rem;
+    }
+    pre {
+      background: #0d1422;
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      border: 1px solid #1e2d4a;
+    }
+    .steps { display: grid; gap: 0.5rem; }
+    .step {
+      display: flex;
+      gap: 0.75rem;
+      align-items: baseline;
+    }
+    .step-num {
+      color: var(--warn);
+      font-weight: 700;
+      min-width: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 2rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="tagline">Genesis Conductor Engine · diamondnode</p>
+    <h1>Procedural Truth Verifier</h1>
+    <p>Double loopback protocol binding q-mem and Ollama paths through eigen projection, Rule 30 VDF sealing, and crystal scoring.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Eight-Step Protocol</h2>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><span><strong>plan</strong> — k-graph topology prior (8-node pipeline)</span></div>
+        <div class="step"><span class="step-num">2</span><span><strong>dispatch</strong> — dual-path probes to /q-mem/ and /v1/</span></div>
+        <div class="step"><span class="step-num">3</span><span><strong>execute</strong> — latency + body-hash trace capture</span></div>
+        <div class="step"><span class="step-num">4</span><span><strong>eigen</strong> — Laplacian eigen projection (numpy; pure-Python fallback)</span></div>
+        <div class="step"><span class="step-num">5</span><span><strong>rule30_vdf</strong> — cellular automaton seal from trace seed</span></div>
+        <div class="step"><span class="step-num">6</span><span><strong>thermo</strong> — optional RAPL Landauer attestation hook</span></div>
+        <div class="step"><span class="step-num">7</span><span><strong>automaton</strong> — plan/trace isomorphism emergence score</span></div>
+        <div class="step"><span class="step-num">8</span><span><strong>truth</strong> — composite crystal_score ≥ 0.85</span></div>
+      </div>
+    </section>
+    <section>
+      <h2>Integration</h2>
+      <ul>
+        <li><strong>Rψ pipeline</strong> — task <code>rpsi_procedural_truth</code> (step 8)</li>
+        <li><strong>Tunnel-Through workflow</strong> — phase <code>phase8_procedural_truth</code></li>
+        <li><strong>EVT record</strong> — <code>record_type: procedural_truth</code></li>
+      </ul>
+    </section>
+    <section>
+      <h2>CLI</h2>
+      <pre>python3 procedural_truth_verifier.py \
+  --qmem-base http://127.0.0.1:8082 \
+  --ollama-base http://127.0.0.1:11434 \
+  --source cli --json</pre>
+    </section>
+    <section>
+      <h2>Crystal Score</h2>
+      <p>Weighted composite: loopback (35%) + eigen stability (30%) + automaton emergence (35%). Pass threshold: <strong>0.85</strong>.</p>
+      <pre>{
+  "metric": "procedural_truth_composite",
+  "target": 0.85,
+  "components": { "loopback", "eigen", "emergence" }
+}</pre>
+    </section>
+    <section>
+      <h2>Repository</h2>
+      <p>Module: <code>genesis_conductor_engine/swarm/procedural_truth_verifier.py</code></p>
+      <p>Org: <a href="https://github.com/Genesis-Conductor-Engine">Genesis-Conductor-Engine</a></p>
+    </section>
+  </main>
+  <footer>
+    Published via here.now · Tunnel-Through Sovereign Operator v2 · 2026-06-27
+  </footer>
+</body>
+</html>
